@@ -5,9 +5,9 @@ toc: true
 
 ## Approach
 
-My teaching starts from a simple conviction: students learn research by doing real research. In my courses they design genuine experiments, analyze their own data, and write up the results. Across fifteen years and two countries, I have taught developmental psychology, research methods, and econometrics in face-to-face, hybrid, and online formats. My full teaching philosophy is here:.
+My teaching starts from a simple conviction: students learn research by doing real research. In my courses they design genuine experiments, analyze their own data, and write up the results. Across fifteen years and two countries, I have taught developmental psychology, research methods, and econometrics in face-to-face, hybrid, and online formats. My full teaching philosophy is here:
 
-[Download my full teaching philosophy statement (PDF)](files/Teaching_Philosophy_Statement_Sep28_2026.pdf)
+[Download my full teaching philosophy statement (PDF)](files/teaching-philosophy.pdf)
 
 ## Teaching credentials
 
@@ -19,6 +19,10 @@ My teaching starts from a simple conviction: students learn research by doing re
   University, 2011 & 2013
 
 ## Courses taught
+
+### University of Washington Bothell, School of Business (2027)
+
+**Introduction to Macroeconomics (BBUS 221)** · undergraduate · Part-time Lecturer, Winter and Spring 2027
 
 ### University of Pittsburgh, Department of Psychology (2018–2024)
 
@@ -36,8 +40,6 @@ for psychology majors.
 Learning and Motivation · Research Methods
 
 ### National University "Kyiv-Mohyla Academy," Department of Finance (2007–2018)
-
-**Associate Professor** (2009–2018)
 
 **Introductory Econometrics** · undergraduate
 : Regression analysis and applied statistical modeling for economics

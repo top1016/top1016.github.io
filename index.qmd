@@ -6,7 +6,7 @@ about:
   links:
     - icon: envelope
       text: Email
-      href: mailto:top18@pitt.edu
+      href: mailto:tp16@uw.edu
     - icon: google
       text: Google Scholar
       href: https://scholar.google.com/citations?user=tZqTatkAAAAJ
@@ -41,6 +41,6 @@ As an educator with fifteen years of university teaching across two
 countries, I teach developmental psychology, research methods, and
 quantitative analysis — helping students connect developmental
 science to the real economic and social conditions of children's
-lives.
+lives. In 2027, I am teaching Introdcution to Macroeconomics at the University of Washington Bothell School of Business.
 
 [Learn more about me →](about.qmd)
